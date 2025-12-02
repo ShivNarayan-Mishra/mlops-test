@@ -1,0 +1,14 @@
+artifact_uri: file:///D:/mlops-project/mlruns/905738541077854706/86c646b5b2b644c0810c2c9b848762db/artifacts
+end_time: 1764663919197
+entry_point_name: ''
+experiment_id: '905738541077854706'
+lifecycle_stage: active
+run_id: 86c646b5b2b644c0810c2c9b848762db
+run_name: invincible-trout-974
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1764663908289
+status: 3
+tags: []
+user_id: ASUS

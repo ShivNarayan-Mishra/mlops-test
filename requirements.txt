@@ -1,0 +1,14 @@
+# Data Manipulation
+pandas
+numpy
+# Machine Learning
+scikit-learn
+joblib
+# API & Server
+fastapi
+uvicorn
+pydantic
+# Operations & Testing
+mlflow
+pytest
+httpx
